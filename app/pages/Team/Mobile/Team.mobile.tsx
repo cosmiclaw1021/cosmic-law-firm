@@ -56,12 +56,12 @@ const TeamMobile: React.FC = () => {
                       {t(member.specialtyKey)}
                     </p>
                   </div>
-                  <div className="relative shrink-0 w-[110px] h-[150px] rounded-2xl border border-slate-100 dark:border-slate-800 overflow-hidden shadow-sm">
+                  <div className="relative shrink-0 w-[150px] h-[200px] rounded-2xl border border-slate-100 dark:border-slate-800 overflow-hidden shadow-sm">
                     <Image
                       src={member.imageSrc}
                       alt={t(member.imageAltKey)}
                       fill
-                      sizes="(max-width: 480px) 120px, 140px"
+                      sizes="150px"
                       className="object-cover"
                     />
                   </div>

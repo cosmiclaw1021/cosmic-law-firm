@@ -90,12 +90,12 @@ const TeamDesktop: React.FC = () => {
                       {t(member.specialtyKey)}
                     </p>
                   </div>
-                  <div className="relative shrink-0 w-[135px] h-[180px] rounded-2xl border border-slate-100 dark:border-slate-800 overflow-hidden shadow-sm">
+                  <div className="relative shrink-0 w-[210px] h-[280px] rounded-2xl border border-slate-100 dark:border-slate-800 overflow-hidden shadow-sm">
                     <Image
                       src={member.imageSrc}
                       alt={t(member.imageAltKey)}
                       fill
-                      sizes="(max-width: 768px) 130px, 170px"
+                      sizes="210px"
                       className="object-cover"
                     />
                   </div>

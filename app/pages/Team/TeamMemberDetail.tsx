@@ -114,12 +114,12 @@ const TeamMemberDetail: React.FC<TeamMemberDetailProps> = ({ member, lng }) => {
               className="flex-1"
             >
               {/* Mobile Profile Image - Floated for wrap-around effect */}
-              <div className="lg:hidden float-right ml-6 mb-4 w-[45%] max-w-[200px] aspect-[3/4] relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-800 z-10">
+              <div className="lg:hidden float-right ml-6 mb-4 w-[58%] max-w-[280px] aspect-[3/4] relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-800 z-10">
                 <Image
                   src={member.imageSrc}
                   alt={t(member.imageAltKey)}
                   fill
-                  sizes="200px"
+                  sizes="280px"
                   className="object-cover"
                   priority
                 />
@@ -165,7 +165,7 @@ const TeamMemberDetail: React.FC<TeamMemberDetailProps> = ({ member, lng }) => {
             </motion.div>
 
             {/* Sidebar / Desktop Image & Details */}
-            <div className="w-full lg:w-80 shrink-0 space-y-8">
+            <div className="w-full lg:w-[28rem] shrink-0 space-y-8">
               {/* Desktop Image */}
               <motion.div 
                 variants={currentFadeInUp}
@@ -178,7 +178,7 @@ const TeamMemberDetail: React.FC<TeamMemberDetailProps> = ({ member, lng }) => {
                   src={member.imageSrc}
                   alt={t(member.imageAltKey)}
                   fill
-                  sizes="320px"
+                  sizes="448px"
                   className="object-cover"
                 />
               </motion.div>
